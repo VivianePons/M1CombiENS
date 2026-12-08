@@ -21,5 +21,23 @@ Following the model of the `MyBinaryWords` class created during the lecture, imp
 
 * Take the list the permutations of `1,2,3` in lexicographic order. Compute the number of values which change between each two elements of the list (for the first element of the list, we consider that all the values are changed).
 * Find a recursive formula for $P_n$ the total number of modified values when listing the permutations
-* Prove that $P_n = \sum_{k=0}^{n-1} \frac{n!}{k!}$ 
+* Prove that 
+
+$$P_n = \sum_{k=0}^{n-1} \frac{n!}{k!}$$
+
+* Remember that $e^x = \sum_{k=0}^{+\infty} \frac{1}{!}$. Deduce that the complexity of the iteration of permutations (for the number of changed values) is in constant amortized time.
+
+## Exercise 4
+
+Read the Wikipedia page of the [Steinhaus–Johnson–Trotter algorithm](https://en.wikipedia.org/wiki/Steinhaus%E2%80%93Johnson%E2%80%93Trotter_algorithm) which describes an Hamiltonian path to iterate through the permutations.
+
+* When are two permutations considered adjacent?
+* Give the list of permutations of size 3 following the algorithm
+* Implement this iteration into your class
+
+## Exercise 5
+
+Create a new class called MultiPermutations which represent permutations of a set with certain values being repeated, for example `1,1,2,3`. 
+* Compute the cardinality using a recursive algorithm
+* Adapt the previous classical methods (iter, rank, unrank, etc.) to multi permutations
 
