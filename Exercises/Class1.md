@@ -25,7 +25,7 @@ Following the model of the `MyBinaryWords` class created during the lecture, imp
 
 $$P_n = \sum_{k=0}^{n-1} \frac{n!}{k!}$$
 
-* Remember that $e^x = \sum_{k=0}^{+\infty} \frac{1}{!}$. Deduce that the complexity of the iteration of permutations (for the number of changed values) is in constant amortized time.
+* Remember that $e^x = \sum_{k=0}^{+\infty} \frac{x^k}{k!}$. Deduce that the complexity of the iteration of permutations (for the number of changed values) is in constant amortized time.
 
 ## Exercise 4
 
